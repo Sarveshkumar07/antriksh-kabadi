@@ -1,0 +1,85 @@
+[
+  {
+    "code": "WELCOME200",
+    "title": "₹200 off your first haul",
+    "description": "Flat ₹200 off on bags of ₹999 or more.",
+    "type": "flat",
+    "value": 200,
+    "minOrder": 999,
+    "expiry": "2027-03-31",
+    "terms": [
+      "One coupon per order.",
+      "Cannot be combined with other coupons.",
+      "Applies to the item total, not delivery."
+    ]
+  },
+  {
+    "code": "ORBIT10",
+    "title": "10% off, up to ₹150",
+    "description": "Small bag, small win. 10% off up to ₹150.",
+    "type": "percent",
+    "value": 10,
+    "cap": 150,
+    "minOrder": 499,
+    "expiry": "2026-12-31",
+    "terms": [
+      "Maximum discount is ₹150.",
+      "Ends 31 Dec 2026.",
+      "One coupon per order."
+    ]
+  },
+  {
+    "code": "SAVE15",
+    "title": "15% off, up to ₹300",
+    "description": "15% off up to ₹300 on bags of ₹1,499 or more.",
+    "type": "percent",
+    "value": 15,
+    "cap": 300,
+    "minOrder": 1499,
+    "expiry": "2027-01-31",
+    "terms": [
+      "Maximum discount is ₹300.",
+      "Discount is on the item total after MRP savings.",
+      "One coupon per order."
+    ]
+  },
+  {
+    "code": "LAUNCHPAD",
+    "title": "25% off, up to ₹600",
+    "description": "Big bag energy. 25% off up to ₹600 on ₹2,499 or more.",
+    "type": "percent",
+    "value": 25,
+    "cap": 600,
+    "minOrder": 2499,
+    "expiry": "2027-06-30",
+    "terms": [
+      "Maximum discount is ₹600.",
+      "One coupon per order."
+    ]
+  },
+  {
+    "code": "FLAT500",
+    "title": "₹500 off big hauls",
+    "description": "Flat ₹500 off on bags of ₹3,999 or more.",
+    "type": "flat",
+    "value": 500,
+    "minOrder": 3999,
+    "expiry": "2027-02-28",
+    "terms": [
+      "Cannot be combined with other coupons.",
+      "Not valid on cash on delivery above ₹5,000."
+    ]
+  },
+  {
+    "code": "OLDMOON",
+    "title": "₹300 off, lunar sale",
+    "description": "Flat ₹300 off on bags of ₹799 or more.",
+    "type": "flat",
+    "value": 300,
+    "minOrder": 799,
+    "expiry": "2026-11-30",
+    "terms": [
+      "The lunar sale has ended."
+    ]
+  }
+]

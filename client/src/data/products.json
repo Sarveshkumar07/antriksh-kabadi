@@ -1,0 +1,300 @@
+[
+  {
+    "id": "ok-001",
+    "brand": "Kessler Co.",
+    "name": "Cubesat Solar Wing",
+    "category": "Hardware",
+    "art": "panel",
+    "price": 3499,
+    "mrp": 4999,
+    "variantLabel": "Condition",
+    "variants": [
+      "Flight-tested",
+      "Refurbished",
+      "As found"
+    ],
+    "colors": [
+      "#BFC7FF",
+      "#2B3CF5"
+    ]
+  },
+  {
+    "id": "ok-002",
+    "brand": "Kessler Co.",
+    "name": "Salvaged Comms Dish",
+    "category": "Hardware",
+    "art": "dish",
+    "price": 5999,
+    "mrp": 8999,
+    "variantLabel": "Condition",
+    "variants": [
+      "Flight-tested",
+      "Refurbished",
+      "As found"
+    ],
+    "colors": [
+      "#FFD23F",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": "ok-003",
+    "brand": "Apollo Surplus",
+    "name": "Visor Helmet, replica",
+    "category": "Wearables",
+    "art": "helmet",
+    "price": 2799,
+    "mrp": 3999,
+    "variantLabel": "Colour",
+    "variants": [
+      "Chalk",
+      "Rust",
+      "Slate"
+    ],
+    "colors": [
+      "#BFF0D4",
+      "#FF6A2B"
+    ]
+  },
+  {
+    "id": "ok-004",
+    "brand": "Apollo Surplus",
+    "name": "Lunar Delivery Patch",
+    "category": "Wearables",
+    "art": "patch",
+    "price": 349,
+    "mrp": 599,
+    "variantLabel": "Size",
+    "variants": [
+      "Small",
+      "Large"
+    ],
+    "colors": [
+      "#FFB5C8",
+      "#2B3CF5"
+    ]
+  },
+  {
+    "id": "ok-005",
+    "brand": "Debris & Sons",
+    "name": "Titanium Bolt Set, 12 pcs",
+    "category": "Tools",
+    "art": "bolt",
+    "price": 799,
+    "mrp": 1199,
+    "variantLabel": "Finish",
+    "variants": [
+      "Raw",
+      "Anodised"
+    ],
+    "colors": [
+      "#C9C3FF",
+      "#10131F"
+    ]
+  },
+  {
+    "id": "ok-006",
+    "brand": "Debris & Sons",
+    "name": "Orbital Torque Wrench",
+    "category": "Tools",
+    "art": "wrench",
+    "price": 1899,
+    "mrp": 2499,
+    "variantLabel": "Finish",
+    "variants": [
+      "Raw",
+      "Anodised"
+    ],
+    "colors": [
+      "#9FE3F5",
+      "#FF6A2B"
+    ]
+  },
+  {
+    "id": "ok-007",
+    "brand": "Tankhouse",
+    "name": "Spent Fuel Tank Planter",
+    "category": "Desk",
+    "art": "tank",
+    "price": 2299,
+    "mrp": 3499,
+    "variantLabel": "Colour",
+    "variants": [
+      "Steel",
+      "Burnt orange",
+      "Olive"
+    ],
+    "colors": [
+      "#FF9B6B",
+      "#BFF0D4"
+    ]
+  },
+  {
+    "id": "ok-008",
+    "brand": "Tankhouse",
+    "name": "Re-entry Capsule Lamp",
+    "category": "Desk",
+    "art": "capsule",
+    "price": 4499,
+    "mrp": 6499,
+    "variantLabel": "Colour",
+    "variants": [
+      "Steel",
+      "Burnt orange",
+      "Olive"
+    ],
+    "colors": [
+      "#FFD23F",
+      "#FF6A2B"
+    ]
+  },
+  {
+    "id": "ok-009",
+    "brand": "Kessler Co.",
+    "name": "Mini Dish Phone Stand",
+    "category": "Desk",
+    "art": "dish",
+    "price": 649,
+    "mrp": 999,
+    "variantLabel": "Colour",
+    "variants": [
+      "Steel",
+      "Burnt orange",
+      "Olive"
+    ],
+    "colors": [
+      "#9FE3F5",
+      "#FFD23F"
+    ]
+  },
+  {
+    "id": "ok-010",
+    "brand": "Debris & Sons",
+    "name": "Hex Bolt Paperweight",
+    "category": "Desk",
+    "art": "bolt",
+    "price": 449,
+    "mrp": 799,
+    "variantLabel": "Finish",
+    "variants": [
+      "Raw",
+      "Anodised"
+    ],
+    "colors": [
+      "#BFF0D4",
+      "#2B3CF5"
+    ]
+  },
+  {
+    "id": "ok-011",
+    "brand": "Apollo Surplus",
+    "name": "Mars Mail Patch",
+    "category": "Wearables",
+    "art": "patch",
+    "price": 299,
+    "mrp": 499,
+    "variantLabel": "Size",
+    "variants": [
+      "Small",
+      "Large"
+    ],
+    "colors": [
+      "#FF9B6B",
+      "#10131F"
+    ]
+  },
+  {
+    "id": "ok-012",
+    "brand": "Tankhouse",
+    "name": "Pressure Tank Flask",
+    "category": "Desk",
+    "art": "tank",
+    "price": 1299,
+    "mrp": 1799,
+    "variantLabel": "Colour",
+    "variants": [
+      "Steel",
+      "Burnt orange",
+      "Olive"
+    ],
+    "colors": [
+      "#C9C3FF",
+      "#FFD23F"
+    ]
+  },
+  {
+    "id": "ok-013",
+    "brand": "Kessler Co.",
+    "name": "Panel Coaster Set",
+    "category": "Desk",
+    "art": "panel",
+    "price": 549,
+    "mrp": 899,
+    "variantLabel": "Colour",
+    "variants": [
+      "Steel",
+      "Burnt orange",
+      "Olive"
+    ],
+    "colors": [
+      "#FFB5C8",
+      "#10131F"
+    ]
+  },
+  {
+    "id": "ok-014",
+    "brand": "Debris & Sons",
+    "name": "Tether Wrench Keychain",
+    "category": "Tools",
+    "art": "wrench",
+    "price": 249,
+    "mrp": 399,
+    "variantLabel": "Finish",
+    "variants": [
+      "Raw",
+      "Anodised"
+    ],
+    "colors": [
+      "#BFC7FF",
+      "#FF6A2B"
+    ]
+  },
+  {
+    "id": "ok-015",
+    "brand": "Apollo Surplus",
+    "name": "Cadet Helmet, kids",
+    "category": "Wearables",
+    "art": "helmet",
+    "price": 1499,
+    "mrp": 1999,
+    "variantLabel": "Colour",
+    "variants": [
+      "Chalk",
+      "Rust",
+      "Slate"
+    ],
+    "colors": [
+      "#9FE3F5",
+      "#2B3CF5"
+    ]
+  },
+  {
+    "id": "ok-016",
+    "brand": "Tankhouse",
+    "name": "Capsule Cookie Jar",
+    "category": "Desk",
+    "art": "capsule",
+    "price": 999,
+    "mrp": 1499,
+    "variantLabel": "Colour",
+    "variants": [
+      "Steel",
+      "Burnt orange",
+      "Olive"
+    ],
+    "colors": [
+      "#BFF0D4",
+      "#10131F"
+    ]
+  }
+]
